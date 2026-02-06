@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Jersey+10&family=Jersey+25&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /*obriga o body a ocupar a tela toda*/
+    background: url(./img/porDoSol.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    width: 500px;
+    background-color: transparent;
+    border: 2px solid rgba(225, 225, 225, .2); 
+    border-radius: 15px;
+    color: #ffff;
+    padding: 40px 50px;
+    box-shadow: rgba(148, 108, 33, 0.653) 0px 22px 70px 4px;
+    backdrop-filter: blur(4px);
+}
+
+.container h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 70px;
+    margin: 30px 0;
+    border-radius: 40px;
+}
+
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid rgba(225, 225, 225, .2);
+    border-radius: 40px;
+    outline: none;
+    font-size: 18px;
+    color: #ffff;
+    padding: 25px 50px 25px 25px;
+}
+
+.input-box input::placeholder {
+    color: #ffff;
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%); /*Se você colocar apenas o top o item vai começar no meio. Ai pra colocar de fato no meio usa translate no eixo y  que o eixo vertical, e coloca -50% pra colocar de fato no meio*/
+    font-size: 25px;
+}
+
+.lembrar-esqueci {
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 20px;
+}
+
+.lembrar-esqueci label input {
+    accent-color: #ffff; /*cor da caixinha do input checkbox*/
+    margin-right: 5px;
+}
+
+.lembrar-esqueci a {
+    color: #ffff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.lembrar-esqueci a:hover {
+    text-decoration: underline;
+}
+
+.login {
+    width: 100%;
+    height: 45px;
+    background-color: #ffff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f1e1e;
+    box-shadow: rgba(125, 125, 125, 0.3) 0px 14px 28px, rgba(130, 130, 130, 0.25) 0px 10px 10px;
+    margin-top: 15px;
+}
+
+.login:hover {
+    background-color: rgba(125, 125, 125, 0.3);
+    border: 2px solid #ffff;
+    color: #ffff;
+    transition: 0.5s;
+}
+
+.cadastrar {
+    font-size: 15px;
+    text-align: center;
+    margin: 25px 0 0 ;
+}
+
+.cadastrar a {
+    text-decoration: none;
+    color: #ffff;
+    font-weight: 700;
+}
+
+.cadastrar a:hover {
+    text-decoration: underline;
+}
